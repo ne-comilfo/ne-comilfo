@@ -33,6 +33,4 @@ Interactive historical web application with maps and media content.
 
 ## Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ne-comilfo&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ne-comilfo&layout=compact&hide_border=true)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ne-comilfo&layout=compact&theme=transparent&hide_border=true&langs_count=8)
