@@ -1,10 +1,12 @@
 # Frontend Developer
 
-Building web applications with React, Next.js and TypeScript.
+Разрабатываю веб-приложения на React и TypeScript.
 
-Currently developing full stack projects and expanding expertise in backend development and databases.
+Работаю с архитектурой frontend-приложений, серверным и клиентским состоянием, SSR, API и асинхронными процессами.
 
-## Stack
+Развиваюсь в full-stack разработке: использую Node.js и PostgreSQL для создания backend-части приложений.
+
+## Стек
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -21,16 +23,22 @@ Currently developing full stack projects and expanding expertise in backend deve
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Projects
+## Проекты
 
 ### Football Hub
 
-Football platform built with Next.js featuring teams, players, match statistics and API integrations.
+Веб-приложение о футболе на Next.js.
+
+Реализованы страницы команд и игроков, работа с URL-параметрами и фильтрами, получение данных из внешних API и управление серверным состоянием.
+
+**Стек:** Next.js, React, TypeScript, TanStack Query.
 
 ### Leningrad
 
-Interactive historical web application with maps and media content.
+Интерактивное веб-приложение, посвящённое истории Ленинграда.
 
-## Stats
+Реализованы интерактивные карты и работа с мультимедийным контентом.
+
+## Статистика
 
 ![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ne-comilfo&layout=compact&theme=transparent&hide_border=true&langs_count=8)
