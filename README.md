@@ -23,22 +23,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Проекты
-
-### Football Hub
-
-Веб-приложение о футболе на Next.js.
-
-Реализованы страницы команд и игроков, работа с URL-параметрами и фильтрами, получение данных из внешних API и управление серверным состоянием.
-
-**Стек:** Next.js, React, TypeScript, TanStack Query.
-
-### Leningrad
-
-Интерактивное веб-приложение, посвящённое истории Ленинграда.
-
-Реализованы интерактивные карты и работа с мультимедийным контентом.
-
 ## Статистика
 
 ![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ne-comilfo&layout=compact&theme=transparent&hide_border=true&langs_count=8)
